@@ -72,3 +72,9 @@ appartiennent à leurs titulaires. Les glyphes de Thread et de Zigbee des onglet
 simplifiés, faits pour cette app, et ne servent qu'à identifier ces deux réseaux. Ils ne signifient pas que Maillage IoT
 est fait, soutenu ou approuvé par le Thread Group ou par la Connectivity Standards Alliance. L'icône de l'app est
 générée par [outils/icone/generer.swift](outils/icone/generer.swift).
+
+## Licence
+
+[MIT](LICENSE) : chacun peut utiliser, modifier et vendre ce projet, à condition de garder la mention
+d'auteur et de licence. Le nom et le logo du projet n'en font pas partie. Les noms et logos de
+Thread et de Zigbee appartiennent à leurs titulaires et n'en font pas partie non plus.
